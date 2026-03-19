@@ -1,0 +1,14 @@
+node_modules
+.git
+.gitignore
+dist
+build
+*.log
+.env
+.env.*
+.DS_Store
+.idea
+.vscode
+*.iml
+target
+*.class
