@@ -1,0 +1,9 @@
+.superpowers/
+node_modules/
+.env
+uploads/
+*.class
+target/
+build/
+.gradle/
+dist/
